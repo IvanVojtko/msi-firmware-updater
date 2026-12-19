@@ -1,0 +1,3606 @@
+{
+ "_about": "MSI monitor firmware-update registry for msi_monitor_fw.py, one entry per MonitorFactory.ModelType of MSI Gaming Intelligence. model_index = model_type + 0x30 = reply byte P[9] of the MCU command \"5800140\\r\". Derived by static reverse engineering of the Windows app; \"src\" fields point into the decompiled app and are informational only.",
+ "models": [
+  {
+   "name": "MPG27C",
+   "display_name": "MPG27C",
+   "model_type": 0,
+   "model_index": "0x30",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:12",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MPG27CQ",
+   "display_name": "MPG27CQ",
+   "model_type": 1,
+   "model_index": "0x31",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:13",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG241C",
+   "display_name": "MAG241C",
+   "model_type": 2,
+   "model_index": "0x32",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:14",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG271C",
+   "display_name": "MAG271C",
+   "model_type": 3,
+   "model_index": "0x33",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:15",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG241CR",
+   "display_name": "MAG241CR",
+   "model_type": 4,
+   "model_index": "0x34",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:16",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG271CR",
+   "display_name": "MAG271CR",
+   "model_type": 5,
+   "model_index": "0x35",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:17",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG271CQR",
+   "display_name": "MAG271CQR",
+   "model_type": 6,
+   "model_index": "0x36",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:18",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MPG27CQ2",
+   "display_name": "MPG27CQ2",
+   "model_type": 9,
+   "model_index": "0x39",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:19",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG321CQR",
+   "display_name": "MAG321CQR",
+   "model_type": 10,
+   "model_index": "0x3A",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:20",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG321CURV",
+   "display_name": "MAG321CURV",
+   "model_type": 11,
+   "model_index": "0x3B",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:21",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG271R",
+   "display_name": "MAG271R",
+   "model_type": 12,
+   "model_index": "0x3C",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:22",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG322CQRV",
+   "display_name": "MAG322CQRV",
+   "model_type": 13,
+   "model_index": "0x3D",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:23",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MPG341CQR",
+   "display_name": "MPG341CQR",
+   "model_type": 14,
+   "model_index": "0x3E",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:24",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG271V",
+   "display_name": "MAG271V",
+   "model_type": 16,
+   "model_index": "0x40",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:25",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MPG341CQRV",
+   "display_name": "MPG341CQRV",
+   "model_type": 17,
+   "model_index": "0x41",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:26",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG251RX",
+   "display_name": "MAG251RX",
+   "model_type": 18,
+   "model_index": "0x42",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:27",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG271QR",
+   "display_name": "MAG271QR",
+   "model_type": 19,
+   "model_index": "0x43",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:28",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG272CRX",
+   "display_name": "MAG272CRX",
+   "model_type": 20,
+   "model_index": "0x44",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:29",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG272CQR",
+   "display_name": "MAG272CQR",
+   "model_type": 21,
+   "model_index": "0x45",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:30",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG272R",
+   "display_name": "MAG272R",
+   "model_type": 22,
+   "model_index": "0x46",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:31",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG272QR",
+   "display_name": "MAG272QR",
+   "model_type": 23,
+   "model_index": "0x47",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:32",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG322CQR",
+   "display_name": "MAG322CQR",
+   "model_type": 24,
+   "model_index": "0x48",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:33",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG322CR",
+   "display_name": "MAG322CR",
+   "model_type": 26,
+   "model_index": "0x4A",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:34",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG272C",
+   "display_name": "MAG272C",
+   "model_type": 27,
+   "model_index": "0x4B",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:35",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG272",
+   "display_name": "MAG272",
+   "model_type": 28,
+   "model_index": "0x4C",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:36",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG270CR",
+   "display_name": "MAG270CR",
+   "model_type": 29,
+   "model_index": "0x4D",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:37",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG271CQP",
+   "display_name": "MAG271CQP",
+   "model_type": 30,
+   "model_index": "0x4E",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:38",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG272QP",
+   "display_name": "MAG272QP",
+   "model_type": 31,
+   "model_index": "0x4F",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:39",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG272CR",
+   "display_name": "MAG272CR",
+   "model_type": 32,
+   "model_index": "0x50",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:40",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG322C",
+   "display_name": "MAG322C",
+   "model_type": 33,
+   "model_index": "0x51",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:41",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG301CR",
+   "display_name": "MAG301CR",
+   "model_type": 34,
+   "model_index": "0x52",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:42",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG273",
+   "display_name": "MAG273",
+   "model_type": 36,
+   "model_index": "0x54",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:43",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG273R",
+   "display_name": "MAG273R",
+   "model_type": 37,
+   "model_index": "0x55",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:44",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG240CR",
+   "display_name": "MAG240CR",
+   "model_type": 38,
+   "model_index": "0x56",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:45",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG274",
+   "display_name": "MAG274",
+   "model_type": 41,
+   "model_index": "0x59",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:46",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG274R",
+   "display_name": "MAG274R",
+   "model_type": 42,
+   "model_index": "0x5A",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:47",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MPG273CQR",
+   "display_name": "MPG273CQR",
+   "model_type": 43,
+   "model_index": "0x5B",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:48",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelAndPanelName_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:53",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": true,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MPG273CQRX_QD",
+   "display_name": "MPG273CQRX-QD",
+   "model_type": 44,
+   "model_index": "0x5C",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:49",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "UART",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:97",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,0) before",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG323CQR",
+   "display_name": "MPG323CQR",
+   "model_type": 45,
+   "model_index": "0x5D",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:50",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:57",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MAG271VCR",
+   "display_name": "MAG271VCR",
+   "model_type": 48,
+   "model_index": "0x60",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:51",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG273CQR",
+   "display_name": "MAG273CQR",
+   "model_type": 49,
+   "model_index": "0x61",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:52",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MPG343CQR",
+   "display_name": "MPG343CQR",
+   "model_type": 50,
+   "model_index": "0x62",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:53",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG274QRF",
+   "display_name": "MAG274QRF",
+   "model_type": 52,
+   "model_index": "0x64",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:54",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:25",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MAG274QRF_QD",
+   "display_name": "MAG274QRF-QD",
+   "model_type": 53,
+   "model_index": "0x65",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:55",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:29",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "AG321CR",
+   "display_name": "AG321CR",
+   "model_type": 54,
+   "model_index": "0x66",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:56",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "AG321CQR",
+   "display_name": "AG321CQR",
+   "model_type": 55,
+   "model_index": "0x67",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:57",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG324CP",
+   "display_name": "MAG324CP",
+   "model_type": 56,
+   "model_index": "0x68",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:58",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:61",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "PAG304CR2",
+   "display_name": "PAG304CR2",
+   "model_type": 58,
+   "model_index": "0x6A",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:59",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG272CQP",
+   "display_name": "MAG272CQP",
+   "model_type": 60,
+   "model_index": "0x6C",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:60",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG322CQP",
+   "display_name": "MAG322CQP",
+   "model_type": 61,
+   "model_index": "0x6D",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:61",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG301RF",
+   "display_name": "MAG301RF",
+   "model_type": 62,
+   "model_index": "0x6E",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:62",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:49",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0D",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MAG245R",
+   "display_name": "MAG245R",
+   "model_type": 63,
+   "model_index": "0x6F",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:63",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG275R",
+   "display_name": "MAG275R",
+   "model_type": 64,
+   "model_index": "0x70",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:64",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MPG341QR",
+   "display_name": "MPG341QR",
+   "model_type": 65,
+   "model_index": "0x71",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:65",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "UART",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:73",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,0) before",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG273R2",
+   "display_name": "MAG273R2",
+   "model_type": 66,
+   "model_index": "0x72",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:66",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:41",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0D",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MAG301CR3",
+   "display_name": "MAG301CR3",
+   "model_type": 67,
+   "model_index": "0x73",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:67",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG274R2",
+   "display_name": "MAG274R2",
+   "model_type": 68,
+   "model_index": "0x74",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:68",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:37",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MAG2742",
+   "display_name": "MAG2742",
+   "model_type": 69,
+   "model_index": "0x75",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:69",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:33",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MPG321QRF_QD",
+   "display_name": "MPG321QRF-QD",
+   "model_type": 70,
+   "model_index": "0x76",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:70",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "UART",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:77",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,0) before",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG321UR_QD",
+   "display_name": "MPG321UR-QD",
+   "model_type": 71,
+   "model_index": "0x77",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:71",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "UART",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:81",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,0) before",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0x77 anywhere in file (49 6E 64 65 77)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:13"
+   },
+   "joystick": {
+    "chip": "Fintek",
+    "filename": "MSI Joystick_Monitor.bin (exact, case-insensitive)",
+    "dll": "MSIISPDll.dll (_Initial,_Release,_SMBUSReadVersion,_SMBUSProgram)",
+    "smbus_slave_addrs": [
+     "0x4E (78, \"port B\")",
+     "0x4F (79, \"port A\")"
+    ],
+    "src": "JoystickFWUpdateLibrary/JoystickFWUpdateLibrary/DeviceFactory.cs:13"
+   },
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG2732",
+   "display_name": "MAG2732",
+   "model_type": 72,
+   "model_index": "0x78",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:72",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:45",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0D",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MAG321QR",
+   "display_name": "MAG321QR",
+   "model_type": 75,
+   "model_index": "0x7B",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:73",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:65",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MAG274QRX",
+   "display_name": "MAG274QRX",
+   "model_type": 76,
+   "model_index": "0x7C",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:74",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "UART",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:101",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,0) before",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG245R2",
+   "display_name": "MAG245R2",
+   "model_type": 77,
+   "model_index": "0x7D",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:75",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG275R2",
+   "display_name": "MAG275R2",
+   "model_type": 78,
+   "model_index": "0x7E",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:76",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG274CP",
+   "display_name": "MAG274CP",
+   "model_type": 79,
+   "model_index": "0x7F",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:77",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:69",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MAG281URF",
+   "display_name": "MAG281URF",
+   "model_type": 80,
+   "model_index": "0x80",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:78",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "UART",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:93",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,0) before",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG281URV",
+   "display_name": "MAG281URV",
+   "model_type": 81,
+   "model_index": "0x81",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:79",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:89",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MPG273CQR_QD",
+   "display_name": "MPG273CQR-QD",
+   "model_type": 82,
+   "model_index": "0x82",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:80",
+   "scaler": {
+    "chip": "Nuvoton",
+    "interface": "None",
+    "update_function": "SupportFirmwareUpdateAndBackup",
+    "check_file": "CheckModelIndex_400Serise",
+    "edid": true,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:105",
+    "device_control": "DeviceControl (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl.cs)",
+    "chip_class": "Nuvoton (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_EDIDUpdate,_EDIDBackup)",
+     "MSILedDll.dll (_SetCMD for post-update OSD reset)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, at file-open (Nuvoton.OpenFW -> CheckFileModelCorrent): file must contain 55 AA 66 99 \"UART\" <ModelType+48> (Nuvoton.cs:458-475)",
+    "update_type_selected": "UpdateFWWithBackupEDIDAndColor (FW only) | UpdateFWAndEDIDWithBackupColor (FW+EDID folder) | UpdateEDID (EDID only)  [WindowViewModel.cs:3835-3848]",
+    "panel_name_check": false,
+    "backup_selection": "0x0F",
+    "edid_ports": [
+     "HDMI0",
+     "HDMI1",
+     "DP1",
+     "TYPEC"
+    ],
+    "post_update": "Sleep, then OSD factory reset \"5b00840001\\r\" via MSILedDll._SetCMD (DeviceControl.cs:196-199, Nuvoton.cs:393-420)",
+    "protocol": "Novatek legacy (NT684xx)",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [
+    "HDMI0",
+    "HDMI1",
+    "DP1",
+    "TYPEC"
+   ],
+   "notes": []
+  },
+  {
+   "name": "MPG321UR_QD_Xbox_Edition",
+   "display_name": "MPG321UR-QD Xbox Edition",
+   "model_type": 83,
+   "model_index": "0x83",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:81",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "UART",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:85",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,0) before",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0x83 anywhere in file (49 6E 64 65 83)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:17"
+   },
+   "joystick": {
+    "chip": "Fintek",
+    "filename": "MSI Joystick_Monitor.bin (exact, case-insensitive)",
+    "dll": "MSIISPDll.dll (_Initial,_Release,_SMBUSReadVersion,_SMBUSProgram)",
+    "smbus_slave_addrs": [
+     "0x4E (78, \"port B\")",
+     "0x4F (79, \"port A\")"
+    ],
+    "src": "JoystickFWUpdateLibrary/JoystickFWUpdateLibrary/DeviceFactory.cs:17"
+   },
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG401QR",
+   "display_name": "MAG401QR",
+   "model_type": 91,
+   "model_index": "0x8B",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:82",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG321QR_QD",
+   "display_name": "MAG321QR-QD",
+   "model_type": 94,
+   "model_index": "0x8E",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:83",
+   "scaler": {
+    "chip": "Nuvoton_NT68500",
+    "interface": "UART",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:109",
+    "device_control": "DeviceControl_NT68500 (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500.cs)",
+    "chip_class": "Nuvoton_NT68500 (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface)",
+     "MSIMysticDll.dll (_GetHWVersion)"
+    ],
+    "dual_fw": false,
+    "model_check": "managed, AFTER _EnableISP (DeviceControl_NT68500.cs:318): 55 AA 66 99 \"UART\" <ModelType+48>; mismatch -> _DisableISP + FailCanReUpdate",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "no SetInterface call (DeviceControl_NT68500 handles only Auto/I2C)",
+    "backup_selection": "0x00 with BackUpEDID=true (DeviceControl_NT68500.cs:311,348)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "UART (rpt 0x02)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": []
+  },
+  {
+   "name": "MAG275CQRXF",
+   "display_name": "MAG 275CQRXF",
+   "model_type": 95,
+   "model_index": "0x8F",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:84",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:133",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MEG342C_QD_OLED",
+   "display_name": "MEG 342C QD-OLED",
+   "model_type": 96,
+   "model_index": "0x90",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:85",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:113",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0x90 anywhere in file (49 6E 64 65 90)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:21"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG325CQRXF",
+   "display_name": "MAG 325CQRXF",
+   "model_type": 97,
+   "model_index": "0x91",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:86",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:129",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG325CQRF_QD",
+   "display_name": "MAG 325CQRF-QD",
+   "model_type": 98,
+   "model_index": "0x92",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:87",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:117",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG275CQRF_QD",
+   "display_name": "MAG 275CQRF-QD",
+   "model_type": 99,
+   "model_index": "0x93",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:88",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:121",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG323UPF",
+   "display_name": "MAG 323UPF",
+   "model_type": 100,
+   "model_index": "0x94",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:89",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": "MSI_MAG_323UPF_FW.",
+    "filename_prefix_src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:279",
+    "special_cases": [
+     "FW-file gate: file version (native) must equal int(curFW)/100, else filename must start with prefix and the token after it must start with the same char as curFW (MainWindow.cs:2753-2775, WindowViewModel.cs:4106-4139)"
+    ],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:137",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG274UPF",
+   "display_name": "MAG 274UPF",
+   "model_type": 101,
+   "model_index": "0x95",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:90",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:125",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG322UPF",
+   "display_name": "MAG 322UPF",
+   "model_type": 104,
+   "model_index": "0x98",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:91",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": "MSI_MAG_322UPF_FW.",
+    "filename_prefix_src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:275",
+    "special_cases": [
+     "FW-file gate: file version (native) must equal int(curFW)/100, else filename must start with prefix and the token after it must start with the same char as curFW (MainWindow.cs:2753-2775, WindowViewModel.cs:4106-4139)"
+    ],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:149",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG341CQP_QD_OLED",
+   "display_name": "MAG 341CQP QD-OLED",
+   "model_type": 105,
+   "model_index": "0x99",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:92",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:141",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0x99 anywhere in file (49 6E 64 65 99)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:41"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG274QRF_QD_E2",
+   "display_name": "MAG 274QRF QD E2",
+   "model_type": 106,
+   "model_index": "0x9A",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:93",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MPG491CQP_QD_OLED",
+   "display_name": "MPG 491CQP QD-OLED",
+   "model_type": 107,
+   "model_index": "0x9B",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:94",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:145",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0x9B anywhere in file (49 6E 64 65 9B)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:37"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG274URF_QD",
+   "display_name": "MPG 274URF QD",
+   "model_type": 109,
+   "model_index": "0x9D",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:95",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:153",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0x9D anywhere in file (49 6E 64 65 9D)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:25"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG271QRX_QD_OLED",
+   "display_name": "MPG 271QRX QD-OLED",
+   "model_type": 110,
+   "model_index": "0x9E",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:96",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": {
+     "0": {
+      "chip": "Nuvoton_NT68500_I2C",
+      "update_function": "SupportFirmwareUpdate_NT68500",
+      "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:161",
+      "protocol": "Novatek NT685xx",
+      "isp_transport": "I2C (rpt 0x04)"
+     },
+     "1": {
+      "chip": "Realtek",
+      "update_function": "SupportFirmwareUpdate_Realtek",
+      "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:165",
+      "protocol": "Realtek",
+      "isp_transport": "I2C bridge (rpt 0x05)"
+     },
+     "2": {
+      "chip": "Nuvoton_NT68500_I2C",
+      "update_function": "SupportFirmwareUpdate_NT68500",
+      "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:169",
+      "protocol": "Novatek NT685xx",
+      "isp_transport": "I2C (rpt 0x04)"
+     }
+    },
+    "filename_prefix": "MSI_MPG_271QRX_QD_FW.",
+    "filename_prefix_src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:283",
+    "special_cases": [
+     "FW-file gate: file version (native) must equal int(curFW)/100, else filename must start with prefix and the token after it must start with the same char as curFW (MainWindow.cs:2753-2775, WindowViewModel.cs:4106-4139)",
+     "Scaler chip chosen by first char of current FW version string: DeviceFactory.NewInstance (DeviceFactory.cs:682-694) and selectUpdateFunction (WindowViewModel.cs:3828)"
+    ],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:157",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0x9E anywhere in file (49 6E 64 65 9E)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:29"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG321URX_QD_OLED",
+   "display_name": "MPG 321URX QD-OLED",
+   "model_type": 111,
+   "model_index": "0x9F",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:97",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": "MSI_MPG_321URX_QD_OLED_FW.",
+    "filename_prefix_src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:287",
+    "special_cases": [
+     "FW-file gate: file version (native) must equal int(curFW)/100, else filename must start with prefix and the token after it must start with the same char as curFW (MainWindow.cs:2753-2775, WindowViewModel.cs:4106-4139)"
+    ],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:175",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0x9F anywhere in file (49 6E 64 65 9F)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:33"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG275CQRXF",
+   "display_name": "MPG 275CQRXF",
+   "model_type": 114,
+   "model_index": "0xA2",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:98",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:183",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xA2 anywhere in file (49 6E 64 65 A2)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:49"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG325CQRXF",
+   "display_name": "MPG 325CQRXF",
+   "model_type": 115,
+   "model_index": "0xA3",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:99",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:199",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xA3 anywhere in file (49 6E 64 65 A3)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:65"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG341CQPX_QD_OLED",
+   "display_name": "MPG 341CQPX QD-OLED",
+   "model_type": 117,
+   "model_index": "0xA5",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:100",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:179",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xA5 anywhere in file (49 6E 64 65 A5)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:45"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG274QRF_QD_E2_MH",
+   "display_name": "MAG 274QRF QD E2 MONSTER HUNTER EDITION",
+   "model_type": 118,
+   "model_index": "0xA6",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:101",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MAG275CQRF_QD_E2",
+   "display_name": "MAG 275CQRF QD E2",
+   "model_type": 119,
+   "model_index": "0xA7",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:102",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:187",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xA7 anywhere in file (49 6E 64 65 A7)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:53"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG345CQR_QD",
+   "display_name": "MPG 345CQR QD",
+   "model_type": 120,
+   "model_index": "0xA8",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:103",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:191",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xA8 anywhere in file (49 6E 64 65 A8)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:57"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG325CQRF_QD_E2",
+   "display_name": "MAG 325CQRF QD E2",
+   "model_type": 123,
+   "model_index": "0xAB",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:104",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:195",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xAB anywhere in file (49 6E 64 65 AB)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:61"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG491CQPX_QD_OLED",
+   "display_name": "MPG 491CQPX QD-OLED",
+   "model_type": 124,
+   "model_index": "0xAC",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:105",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:203",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xAC anywhere in file (49 6E 64 65 AC)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:73"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG321CURX_QD_OLED",
+   "display_name": "MPG 321CURX QD-OLED",
+   "model_type": 125,
+   "model_index": "0xAD",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:106",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelAndPanelName_500Serise",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:207",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": true,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xAD anywhere in file (49 6E 64 65 AD)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:69"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG322URX_QD_OLED",
+   "display_name": "MPG 322URX QD-OLED",
+   "model_type": 126,
+   "model_index": "0xAE",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:107",
+   "scaler": {
+    "chip": "Realtek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_Realtek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:215",
+    "device_control": "DeviceControl_Realtek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_Realtek.cs)",
+    "chip_class": "Realtek (FWUpdaterDll/FWUpdaterDll.Device/Realtek.cs)",
+    "native_dlls": [
+     "CpIspTool\\WinISPTool.exe --ispdiff --fw \"<file>\" --newboot --comm 23 (Realtek.cs:388)",
+     "MSIISPDll.dll (_Initial,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)",
+     "MSILedDll.dll (_Initial,_GetID)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser at file-open (MainWindow.cs:2792 -> Realtek.CheckFileCorrent Realtek.cs:322-354): _GetScalerFileModelIndex(buf, hw0/1: len, hw2: 0xF800, hw) == ModelType+48",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3831-3834]",
+    "panel_name_check": false,
+    "backup_selection": "n/a (WinISPTool handles everything)",
+    "protocol": "Realtek",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "same protocol as X36, untested"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xAE anywhere in file (49 6E 64 65 AE)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:81"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG272URX_QD_OLED",
+   "display_name": "MPG 272URX QD-OLED",
+   "model_type": 127,
+   "model_index": "0xAF",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:108",
+   "scaler": {
+    "chip": "Realtek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_Realtek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [
+     "If current scaler FW is 100..110 the app refuses the update and shows SpecialCaseScalerFWUpdatePanel (DeviceFactory.cs:607-615, MainWindow.cs:2777-2782)"
+    ],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:219",
+    "device_control": "DeviceControl_Realtek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_Realtek.cs)",
+    "chip_class": "Realtek (FWUpdaterDll/FWUpdaterDll.Device/Realtek.cs)",
+    "native_dlls": [
+     "CpIspTool\\WinISPTool.exe --ispdiff --fw \"<file>\" --newboot --comm 23 (Realtek.cs:388)",
+     "MSIISPDll.dll (_Initial,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)",
+     "MSILedDll.dll (_Initial,_GetID)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser at file-open (MainWindow.cs:2792 -> Realtek.CheckFileCorrent Realtek.cs:322-354): _GetScalerFileModelIndex(buf, hw0/1: len, hw2: 0xF800, hw) == ModelType+48",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3831-3834]",
+    "panel_name_check": false,
+    "backup_selection": "n/a (WinISPTool handles everything)",
+    "protocol": "Realtek",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "same protocol as X36, untested"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xAF anywhere in file (49 6E 64 65 AF)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:85"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG321URXW_QD_OLED",
+   "display_name": "MPG 321URXW QD-OLED",
+   "model_type": 128,
+   "model_index": "0xB0",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:109",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": "MSI_MPG_321URXW_QD_OLED_FW.",
+    "filename_prefix_src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:291",
+    "special_cases": [
+     "FW-file gate: file version (native) must equal int(curFW)/100, else filename must start with prefix and the token after it must start with the same char as curFW (MainWindow.cs:2753-2775, WindowViewModel.cs:4106-4139)"
+    ],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:211",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xB0 anywhere in file (49 6E 64 65 B0)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:77"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG322URDFE16",
+   "display_name": "MAG 322URDF E16",
+   "model_type": 129,
+   "model_index": "0xB1",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:110",
+   "scaler": {
+    "chip": "Realtek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_Realtek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:227",
+    "device_control": "DeviceControl_Realtek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_Realtek.cs)",
+    "chip_class": "Realtek (FWUpdaterDll/FWUpdaterDll.Device/Realtek.cs)",
+    "native_dlls": [
+     "CpIspTool\\WinISPTool.exe --ispdiff --fw \"<file>\" --newboot --comm 23 (Realtek.cs:388)",
+     "MSIISPDll.dll (_Initial,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)",
+     "MSILedDll.dll (_Initial,_GetID)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser at file-open (MainWindow.cs:2792 -> Realtek.CheckFileCorrent Realtek.cs:322-354): _GetScalerFileModelIndex(buf, hw0/1: len, hw2: 0xF800, hw) == ModelType+48",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3831-3834]",
+    "panel_name_check": false,
+    "backup_selection": "n/a (WinISPTool handles everything)",
+    "protocol": "Realtek",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "same protocol as X36, untested"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG272URDFE16",
+   "display_name": "MAG 272URDF E16",
+   "model_type": 130,
+   "model_index": "0xB2",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:111",
+   "scaler": {
+    "chip": "Realtek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_Realtek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:223",
+    "device_control": "DeviceControl_Realtek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_Realtek.cs)",
+    "chip_class": "Realtek (FWUpdaterDll/FWUpdaterDll.Device/Realtek.cs)",
+    "native_dlls": [
+     "CpIspTool\\WinISPTool.exe --ispdiff --fw \"<file>\" --newboot --comm 23 (Realtek.cs:388)",
+     "MSIISPDll.dll (_Initial,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)",
+     "MSILedDll.dll (_Initial,_GetID)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser at file-open (MainWindow.cs:2792 -> Realtek.CheckFileCorrent Realtek.cs:322-354): _GetScalerFileModelIndex(buf, hw0/1: len, hw2: 0xF800, hw) == ModelType+48",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3831-3834]",
+    "panel_name_check": false,
+    "backup_selection": "n/a (WinISPTool handles everything)",
+    "protocol": "Realtek",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "same protocol as X36, untested"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG346CQRFX24",
+   "display_name": "MPG 346CQRF X24",
+   "model_type": 131,
+   "model_index": "0xB3",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:112",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500_NonBackupAndSetting",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [
+     "Scaler update unreachable from GUI in this build (see update_type_selected)"
+    ],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:231",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "None -> Start button never enabled (no case in selectUpdateFunction, WindowViewModel.cs:3824-3857); UpdateFWWithoutBackupAndSetting exists in DeviceControl_NT68500_I2C.cs:119 but is unreachable",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "no reference flow"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG274URDFWE16M",
+   "display_name": "MPG 274URDFW E16M",
+   "model_type": 132,
+   "model_index": "0xB4",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:113",
+   "scaler": null,
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "No firmware update of any kind offered by this app build (not in any update dictionary)."
+   ]
+  },
+  {
+   "name": "MPG242RX60N",
+   "display_name": "MPG 242R X60N",
+   "model_type": 134,
+   "model_index": "0xB6",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:114",
+   "scaler": {
+    "chip": "Realtek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_Realtek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:235",
+    "device_control": "DeviceControl_Realtek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_Realtek.cs)",
+    "chip_class": "Realtek (FWUpdaterDll/FWUpdaterDll.Device/Realtek.cs)",
+    "native_dlls": [
+     "CpIspTool\\WinISPTool.exe --ispdiff --fw \"<file>\" --newboot --comm 23 (Realtek.cs:388)",
+     "MSIISPDll.dll (_Initial,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)",
+     "MSILedDll.dll (_Initial,_GetID)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser at file-open (MainWindow.cs:2792 -> Realtek.CheckFileCorrent Realtek.cs:322-354): _GetScalerFileModelIndex(buf, hw0/1: len, hw2: 0xF800, hw) == ModelType+48",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3831-3834]",
+    "panel_name_check": false,
+    "backup_selection": "n/a (WinISPTool handles everything)",
+    "protocol": "Realtek",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "same protocol as X36, untested"
+   },
+   "mcu": null,
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG271QR_QD_OLED_X50",
+   "display_name": "MPG271QR-QD-OLED-X50",
+   "model_type": 135,
+   "model_index": "0xB7",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:115",
+   "scaler": {
+    "chip": "Realtek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_Realtek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:239",
+    "device_control": "DeviceControl_Realtek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_Realtek.cs)",
+    "chip_class": "Realtek (FWUpdaterDll/FWUpdaterDll.Device/Realtek.cs)",
+    "native_dlls": [
+     "CpIspTool\\WinISPTool.exe --ispdiff --fw \"<file>\" --newboot --comm 23 (Realtek.cs:388)",
+     "MSIISPDll.dll (_Initial,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)",
+     "MSILedDll.dll (_Initial,_GetID)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser at file-open (MainWindow.cs:2792 -> Realtek.CheckFileCorrent Realtek.cs:322-354): _GetScalerFileModelIndex(buf, hw0/1: len, hw2: 0xF800, hw) == ModelType+48",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3831-3834]",
+    "panel_name_check": false,
+    "backup_selection": "n/a (WinISPTool handles everything)",
+    "protocol": "Realtek",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "same protocol as X36, untested"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xB7 anywhere in file (49 6E 64 65 B7)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:89"
+   },
+   "joystick": null,
+   "ai_sensor": {
+    "chip": "Egis EV6xx (EV620 on X36)",
+    "sdk": "EVHidSDK.dll",
+    "filename_prefix": "MPG_271QR_QD-OLED_X50_V",
+    "filename_prefix_src": "GamingIntelligence/GamingMonitor.Monitor.FWUpdate/EVHIDUpdater.cs:59",
+    "precondition": "LongCMD Behbuff[15]=='1' and Getbuff[22]=='1' && Getbuff[23]=='0' (StandardPageControl_LongCMD.cs:2071-2081)",
+    "src": "GamingIntelligence/GamingMonitor.Monitor.FWUpdate/EVHIDUpdater.cs:41"
+   },
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG341CQR_QD_OLED_X36",
+   "display_name": "MPG341CQR-QD-OLED-X36",
+   "model_type": 137,
+   "model_index": "0xB9",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:116",
+   "scaler": {
+    "chip": "Realtek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_Realtek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:243",
+    "device_control": "DeviceControl_Realtek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_Realtek.cs)",
+    "chip_class": "Realtek (FWUpdaterDll/FWUpdaterDll.Device/Realtek.cs)",
+    "native_dlls": [
+     "CpIspTool\\WinISPTool.exe --ispdiff --fw \"<file>\" --newboot --comm 23 (Realtek.cs:388)",
+     "MSIISPDll.dll (_Initial,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)",
+     "MSILedDll.dll (_Initial,_GetID)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser at file-open (MainWindow.cs:2792 -> Realtek.CheckFileCorrent Realtek.cs:322-354): _GetScalerFileModelIndex(buf, hw0/1: len, hw2: 0xF800, hw) == ModelType+48",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3831-3834]",
+    "panel_name_check": false,
+    "backup_selection": "n/a (WinISPTool handles everything)",
+    "protocol": "Realtek",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "implemented, flashed [HW]"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xB9 anywhere in file (49 6E 64 65 B9)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:93"
+   },
+   "joystick": null,
+   "ai_sensor": {
+    "chip": "Egis EV6xx (EV620 on X36)",
+    "sdk": "EVHidSDK.dll",
+    "filename_prefix": "MPG_341CQR_QD-OLED_X36_V",
+    "filename_prefix_src": "GamingIntelligence/GamingMonitor.Monitor.FWUpdate/EVHIDUpdater.cs:55",
+    "precondition": "LongCMD Behbuff[15]=='1' and Getbuff[22]=='1' && Getbuff[23]=='0' (StandardPageControl_LongCMD.cs:2071-2081)",
+    "src": "GamingIntelligence/GamingMonitor.Monitor.FWUpdate/EVHIDUpdater.cs:42"
+   },
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MPG322UR_QD_OLED_X24",
+   "display_name": "MPG322UR-QD-OLED-X24",
+   "model_type": 142,
+   "model_index": "0xBE",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:117",
+   "scaler": {
+    "chip": "Realtek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_Realtek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:247",
+    "device_control": "DeviceControl_Realtek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_Realtek.cs)",
+    "chip_class": "Realtek (FWUpdaterDll/FWUpdaterDll.Device/Realtek.cs)",
+    "native_dlls": [
+     "CpIspTool\\WinISPTool.exe --ispdiff --fw \"<file>\" --newboot --comm 23 (Realtek.cs:388)",
+     "MSIISPDll.dll (_Initial,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)",
+     "MSILedDll.dll (_Initial,_GetID)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser at file-open (MainWindow.cs:2792 -> Realtek.CheckFileCorrent Realtek.cs:322-354): _GetScalerFileModelIndex(buf, hw0/1: len, hw2: 0xF800, hw) == ModelType+48",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3831-3834]",
+    "panel_name_check": false,
+    "backup_selection": "n/a (WinISPTool handles everything)",
+    "protocol": "Realtek",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "same protocol as X36, untested"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xBE anywhere in file (49 6E 64 65 BE)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:97"
+   },
+   "joystick": null,
+   "ai_sensor": {
+    "chip": "Egis EV6xx (EV620 on X36)",
+    "sdk": "EVHidSDK.dll",
+    "filename_prefix": "MPG_322UR_QD-OLED_X24_V",
+    "filename_prefix_src": "GamingIntelligence/GamingMonitor.Monitor.FWUpdate/EVHIDUpdater.cs:51",
+    "precondition": "LongCMD Behbuff[15]=='1' and Getbuff[22]=='1' && Getbuff[23]=='0' (StandardPageControl_LongCMD.cs:2071-2081)",
+    "src": "GamingIntelligence/GamingMonitor.Monitor.FWUpdate/EVHIDUpdater.cs:40"
+   },
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG271KPD7",
+   "display_name": "MAG271KPD7",
+   "model_type": 144,
+   "model_index": "0xC0",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:118",
+   "scaler": {
+    "chip": "Realtek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_Realtek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:251",
+    "device_control": "DeviceControl_Realtek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_Realtek.cs)",
+    "chip_class": "Realtek (FWUpdaterDll/FWUpdaterDll.Device/Realtek.cs)",
+    "native_dlls": [
+     "CpIspTool\\WinISPTool.exe --ispdiff --fw \"<file>\" --newboot --comm 23 (Realtek.cs:388)",
+     "MSIISPDll.dll (_Initial,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)",
+     "MSILedDll.dll (_Initial,_GetID)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser at file-open (MainWindow.cs:2792 -> Realtek.CheckFileCorrent Realtek.cs:322-354): _GetScalerFileModelIndex(buf, hw0/1: len, hw2: 0xF800, hw) == ModelType+48",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3831-3834]",
+    "panel_name_check": false,
+    "backup_selection": "n/a (WinISPTool handles everything)",
+    "protocol": "Realtek",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "same protocol as X36, untested"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xC0 anywhere in file (49 6E 64 65 C0)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:101"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MEG_X",
+   "display_name": "MEG-X",
+   "model_type": 145,
+   "model_index": "0xC1",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:119",
+   "scaler": {
+    "chip": "Nuvoton_NT68500_I2C",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_NT68500",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:255",
+    "device_control": "DeviceControl_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_NT68500_I2C.cs)",
+    "chip_class": "Nuvoton_NT68500_I2C (FWUpdaterDll/FWUpdaterDll.Device/Nuvoton_NT68500_I2C.cs)",
+    "native_dlls": [
+     "MSIISPDll.dll (_Initial,_Release,_GetICNumber,_EnableISP,_DisableISP,_EEPROM_WP,_ScalerErase,_ScalerProgram,_SetInterface,_GetScalerFileFWVersion,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": true,
+    "model_check": "managed, before ISP (DeviceControl_NT68500_I2C.cs:290; Nuvoton_NT68500_I2C.cs:420-439): 55 AA 66 99 \"UART\" <ModelType+48>",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3830-3834]",
+    "panel_name_check": false,
+    "set_interface": "SetInterface(index,1) before; SetInterface(index,0) after (I2C only)",
+    "backup_selection": "0xC0 (ColorTemperature|SN) for UpdateFW (DeviceControl_NT68500_I2C.cs:333,359)",
+    "protocol": "Novatek NT685xx",
+    "isp_transport": "I2C (rpt 0x04)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xC1 anywhere in file (49 6E 64 65 C1)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:105"
+   },
+   "joystick": null,
+   "ai_sensor": {
+    "chip": "Egis EV6xx (EV620 on X36)",
+    "sdk": "EVHidSDK.dll",
+    "filename_prefix": "MEG_X_V",
+    "filename_prefix_src": "GamingIntelligence/GamingMonitor.Monitor.FWUpdate/EVHIDUpdater.cs:63",
+    "precondition": "LongCMD Behbuff[15]=='1' and Getbuff[22]=='1' && Getbuff[23]=='0' (StandardPageControl_LongCMD.cs:2071-2081)",
+    "src": "GamingIntelligence/GamingMonitor.Monitor.FWUpdate/EVHIDUpdater.cs:43"
+   },
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG322URD16",
+   "display_name": "MAG322URD16",
+   "model_type": 147,
+   "model_index": "0xC3",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:120",
+   "scaler": {
+    "chip": "MediaTek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_MediaTek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:259",
+    "device_control": "DeviceControl_MediaTek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_MediaTek.cs)",
+    "chip_class": "MediaTek (FWUpdaterDll/FWUpdaterDll.Device/MediaTek.cs)",
+    "native_dlls": [
+     "MSIISPDll_MTK.dll (_Initial,_Release,_GetICNumber,_EnableMTKISP,_ExitMTKISP,_ProgramMTKISP,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName)",
+     "MSIMysticDll_MTK.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser in UpdateFW before ISP (DeviceControl_MediaTek.cs:130; MediaTek.cs:376-393): _GetScalerFileModelIndex(buf,len,hw=3) == ModelType+48 AND _GetScalerFilePanelName(hw=3) must succeed (name not compared)",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3832-3834]",
+    "panel_name_check": false,
+    "backup_selection": "_ProgramMTKISP(BackUp=true, BackupSelection=0, ActionSelection=3) (MediaTek.cs:299-303)",
+    "protocol": "MediaTek/MStar",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xC3 anywhere in file (49 6E 64 65 C3)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:109"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": []
+  },
+  {
+   "name": "MPG_OLED_322URDY24",
+   "display_name": "MPG-OLED-322URDY24",
+   "model_type": 149,
+   "model_index": "0xC5",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:121",
+   "scaler": {
+    "chip": "Realtek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_Realtek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:263",
+    "device_control": "DeviceControl_Realtek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_Realtek.cs)",
+    "chip_class": "Realtek (FWUpdaterDll/FWUpdaterDll.Device/Realtek.cs)",
+    "native_dlls": [
+     "CpIspTool\\WinISPTool.exe --ispdiff --fw \"<file>\" --newboot --comm 23 (Realtek.cs:388)",
+     "MSIISPDll.dll (_Initial,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName[missing export])",
+     "MSIMysticDll.dll (_Initial,_GetHWVersion)",
+     "MSILedDll.dll (_Initial,_GetID)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser at file-open (MainWindow.cs:2792 -> Realtek.CheckFileCorrent Realtek.cs:322-354): _GetScalerFileModelIndex(buf, hw0/1: len, hw2: 0xF800, hw) == ModelType+48",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3831-3834]",
+    "panel_name_check": false,
+    "backup_selection": "n/a (WinISPTool handles everything)",
+    "protocol": "Realtek",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "same protocol as X36, untested"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xC5 anywhere in file (49 6E 64 65 C5)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:113"
+   },
+   "joystick": null,
+   "ai_sensor": {
+    "chip": "Egis EV6xx (EV620 on X36)",
+    "sdk": "EVHidSDK.dll",
+    "filename_prefix": "MPG_OLED_322URDY24_V",
+    "filename_prefix_src": "GamingIntelligence/GamingMonitor.Monitor.FWUpdate/EVHIDUpdater.cs:67",
+    "precondition": "LongCMD Behbuff[15]=='1' and Getbuff[22]=='1' && Getbuff[23]=='0' (StandardPageControl_LongCMD.cs:2071-2081)",
+    "src": "GamingIntelligence/GamingMonitor.Monitor.FWUpdate/EVHIDUpdater.cs:44"
+   },
+   "backup_ports": [],
+   "notes": [
+    "Shipped MSIISPDll.dll lacks _GetScalerFilePanelName; managed Init() returns false but all delegates needed for update are bound first, so update still runs [I]."
+   ]
+  },
+  {
+   "name": "MAG401QR20",
+   "display_name": "MAG401QR20",
+   "model_type": 153,
+   "model_index": "0xC9",
+   "model_type_src": "MonitorControlLibrary/MonitorControlLibrary/MonitorFactory.cs:122",
+   "scaler": {
+    "chip": "MediaTek",
+    "interface": "I2C",
+    "update_function": "SupportFirmwareUpdate_MediaTek",
+    "check_file": "CheckModelIndex_500Series",
+    "edid": false,
+    "diff_scaler_map": null,
+    "filename_prefix": null,
+    "filename_prefix_src": null,
+    "special_cases": [],
+    "src": "FWUpdaterDll/FWUpdaterDll/DeviceFactory.cs:267",
+    "device_control": "DeviceControl_MediaTek (FWUpdaterDll/FWUpdaterDll.Device/DeviceControl_MediaTek.cs)",
+    "chip_class": "MediaTek (FWUpdaterDll/FWUpdaterDll.Device/MediaTek.cs)",
+    "native_dlls": [
+     "MSIISPDll_MTK.dll (_Initial,_Release,_GetICNumber,_EnableMTKISP,_ExitMTKISP,_ProgramMTKISP,_GetScalerFileFWVersion,_GetScalerFileModelIndex,_GetScalerFilePanelName)",
+     "MSIMysticDll_MTK.dll (_Initial,_GetHWVersion)"
+    ],
+    "dual_fw": null,
+    "model_check": "native parser in UpdateFW before ISP (DeviceControl_MediaTek.cs:130; MediaTek.cs:376-393): _GetScalerFileModelIndex(buf,len,hw=3) == ModelType+48 AND _GetScalerFilePanelName(hw=3) must succeed (name not compared)",
+    "update_type_selected": "UpdateFW [WindowViewModel.cs:3832-3834]",
+    "panel_name_check": false,
+    "backup_selection": "_ProgramMTKISP(BackUp=true, BackupSelection=0, ActionSelection=3) (MediaTek.cs:299-303)",
+    "protocol": "MediaTek/MStar",
+    "isp_transport": "I2C bridge (rpt 0x05)",
+    "linux_status": "decoded, not implemented"
+   },
+   "mcu": {
+    "chip": "Nuvoton (NuMicro, NuvoISP-over-HID)",
+    "check_model": true,
+    "file_marker": "\"Inde\" + 0xC9 anywhere in file (49 6E 64 65 C9)",
+    "dll": "MCUISPDll.dll (_Initial,_Release,_StartFWUpdate,_GetApromVersion,_GetMCUPartNumber)",
+    "usb_normal": "1462:3FA4 MI_00",
+    "usb_bootloader": "0416:3F00 or 0416:A316",
+    "src": "MCUFWUpdateLibrary/MCUFWUpdateLibrary/DeviceFactory.cs:117"
+   },
+   "joystick": null,
+   "ai_sensor": null,
+   "backup_ports": [],
+   "notes": []
+  }
+ ]
+}
